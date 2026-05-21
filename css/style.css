@@ -148,3 +148,51 @@ button {
 
 .status-on { color: #22c55e; font-weight: bold; margin: 10px 0; }
 .status-off { color: #ef4444; font-weight: bold; margin: 10px 0; }
+
+/* Estilo base para os dois botões */
+#prevBtn, #nextBtn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5); /* Fundo preto transparente */
+    color: white;
+    border: none;
+    padding: 20px;
+    cursor: pointer;
+    font-size: 25px;
+    border-radius: 50%; /* Faz o botão ficar redondo */
+    z-index: 10;
+    transition: background 0.3s; /* Efeito suave ao passar o mouse */
+}
+
+/* Efeito de hover (quando passa o mouse) */
+#prevBtn:hover, #nextBtn:hover {
+    background: rgba(0,0,0,0.8);
+}
+
+/* Posição específica de cada um */
+#prevBtn {
+    left: 20px;
+}
+
+#nextBtn {
+    right: 20px;
+}
+
+#carousel-title {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #003478; 
+}
+
+/* Aproveite para estilizar o link que o JS injeta lá dentro */
+#carousel-title a {
+    text-decoration: none;
+    color: inherit; 
+}
+
+#carousel-title a:hover {
+    text-decoration: underline; /* Adiciona um sublinhado ao passar o mouse */
+}

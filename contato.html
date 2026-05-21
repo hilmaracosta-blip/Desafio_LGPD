@@ -13,7 +13,7 @@
 <body>
     <header>       
         <div>
-            <img src="img/logo-ford-256.png" width="150" class="logo" />
+            <img src="img/logo-ford-256.png" width="150" class="logo" alt="logotipo da ford" />
         </div>
         <nav>
             <ul>
@@ -33,7 +33,7 @@
     <main>
         <div class="forms">
             <div>
-                <img src="img/xls 2.2 diesel.jpg">
+                <img src="img/xls 2.2 diesel.jpg" alt="Ford XLS 2.2 Diesel">
             </div>
             <div>
                 <h2 class="titulo">Sobre Você</h2>
@@ -43,7 +43,8 @@
                   <input type="text" name="cpf" placeholder="CPF*" class="fordform" required>
                     <input type="text" name="sobrenome" placeholder="SOBRENOME*" class="fordform" required>
                 <input type="tel" name="telefone" placeholder="TELEFONE*" class="fordform" required>
-                <select name="tipo_contato" class="fordform" required>
+                <label for="tipo_contato">Motivo do Contato:</label>
+                <select name="tipo_contato" id="tipo_contato" class="fordform" required>
                     <option value="" disabled selected>TIPO DE CONTATO*</option>
                     <option value="elogio">Elogio</option>
                     <option value="reclamacao">Reclamação</option>
@@ -59,13 +60,13 @@
         <nav id="social">
             <ul>
                 <li><span class="redesociais">Redes Sociais</span></li>
-                <li><a href="#" title="Facebook"><img src="img/facebook-50.png"></a></li>
-                <li><a href="#" title="YouTube"><img src="img/youtube-squared-50.png"></a></li>
-                <li><a href="#" title="Instagram"><img src="img/instagram-logo-50.png"></a></li>
+                <li><a href="#" title="Facebook"><img src="img/facebook-50.png" alt="Ícone do Facebook"></a></li>
+                <li><a href="#" title="YouTube"><img src="img/youtube-squared-50.png" alt="Ícone do YouTube"></a></li>
+                <li><a href="#" title="Instagram"><img src="img/instagram-logo-50.png" alt="Ícone do Instagram"></a></li>
             </ul>
         </nav>
         <div>
-           <img src="img/ford-96.png" width="70"  />
+           <img src="img/ford-96.png" width="70"  alt="Logotipo da Ford">
         </div>
     </footer>    
 </body>
