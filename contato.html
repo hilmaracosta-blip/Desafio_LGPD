@@ -44,12 +44,12 @@
                     <input type="text" name="sobrenome" placeholder="SOBRENOME*" class="fordform" required>
                 <input type="tel" name="telefone" placeholder="TELEFONE*" class="fordform" required>
                
-                <select name="tipo_contato" id="tipo_contato" class="fordform" required>
-                    <option value="" disabled selected>TIPO DE CONTATO*</option>
-                    <option value="elogio">Elogio</option>
-                    <option value="reclamacao">Reclamação</option>
-                    <option value="solicitacao">Solicitação</option>
-                </select>
+                <select name="tipo_contato" id="tipo_contato" class="fordform" aria-label="Motivo do Contato" required>
+                <option value="" disabled selected>TIPO DE CONTATO*</option>
+                <option value="elogio">Elogio</option>
+                <option value="reclamacao">Reclamação</option>
+               <option value="solicitacao">Solicitação</option>
+            </select>
                 <textarea name="mensagem" placeholder="MENSAGEM*" class="fordform" required></textarea>
             <button type="submit" id="enviarBtn">Enviar</button>
             </form>
