@@ -1,3 +1,31 @@
+/* Layout Geral */
+.forms {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px; 
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.coluna-imagem {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.coluna-form {
+    display: inline-block;
+    vertical-align: top;
+    text-align: left;
+}
+
+h2.titulo {
+    text-align: left;
+    font-weight: 800;
+    margin-left: 8px;
+}
+
+/* Campos do Formulário */
 .fordform {
     display: block;
     width: 300px;
@@ -10,45 +38,78 @@
 }
 
 select.fordform {
-    width: 310px;
-    height: 36px;
+    width: 312px;
+    height: 38px;
     color: #807d7d;
 }
 
-input:focus-visible {
+textarea.fordform {
+    height: 80px;
+    resize: none;
+}
+
+input:focus-visible, select:focus-visible, textarea:focus-visible {
     outline: none;
 }
 
-select:focus-visible {
-    outline: none;
-}
-
-main div {
-    display: inline-block;
-    vertical-align: top;
+/* Container da LGPD */
+.lgpd-container {
     text-align: left;
-    padding-top: 30px;
-    padding-bottom: 30px;
+    margin: 12px 8px 5px 8px;
+    font-size: 12px;
+    color: #000000;
+    max-width: 310px;
 }
 
-.forms {
-    display: block;
-    text-align: center;
+.lgpd-texto {
+    margin-top: 0;
+    margin-bottom: 8px;
+    line-height: 1.4;
+    text-align: justify;
 }
 
-h2 {
-    text-align: left;
-    font-weight: 800;
+.lgpd-texto a {
+    color: #1351d8;
+    text-decoration: underline;
+    font-weight: bold;
 }
 
+/* Checkboxes */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 6px;
+}
 
-button {
+.checkbox-group input[type="checkbox"] {
+    margin: 0 6px 0 0 !important;
+    width: auto !important;
+    height: auto !important;
+    cursor: pointer;
+}
+
+/* O BOTÃO ENVIAR ALINHADO À DIREITA */
+#enviarBtn {
     width: 200px;
     height: 40px;
-    margin-right: 8px;
-    float: right;
+    background: #1351d8; /* Cor azul padrão */
+    color: #fff;
+    border: 0px;
+    border-radius: 10px;
+    cursor: pointer;
+    float: right; /* Joga o botão para a extrema direita */
+    margin-top: 15px;
+    margin-right: 8px; /* Alinha com a borda do formulário */
 }
 
-.titulo {
-    margin-left: 8px;
+#enviarBtn:hover {
+    background: #1b357e;
 }
+
+/* Estilo que desabilita visualmente o botão (Cinza) */
+#enviarBtn:disabled {
+    background: #cccccc !important;
+    color: #666666 !important;
+    cursor: not-allowed;
+}
+

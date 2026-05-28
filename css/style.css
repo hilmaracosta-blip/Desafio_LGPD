@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+
 
 body {
     background: #FFFFFF;
@@ -196,3 +196,5 @@ button {
 #carousel-title a:hover {
     text-decoration: underline; /* Adiciona um sublinhado ao passar o mouse */
 }
+
+

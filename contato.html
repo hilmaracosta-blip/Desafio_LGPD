@@ -8,7 +8,7 @@
     <link href="css/reset.css" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
     <link href="css/form.css" rel="stylesheet">
-    <script src="js/form.js"></script>
+    
 </head>
 <body>
     <header>       
@@ -17,45 +17,62 @@
         </div>
         <nav>
             <ul>
-                <li>
-                    <a href="index.html">Home</a>
-                </li>
-                <li>
-                    <a href="lancamento.html">Lançamento</a>
-                </li>
-                <li>
-                    <a href="contato.html">Contato</a>
-                </li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lancamento.html">Lançamento</a></li>
+                <li><a href="contato.html">Contato</a></li>
             </ul>
         </nav>
-
     </header>
+
     <main>
         <div class="forms">
-            <div>
+            <div class="coluna-imagem">
                 <img src="img/xls 2.2 diesel.jpg" alt="Ford XLS 2.2 Diesel">
             </div>
-            <div>
+            
+            <div class="coluna-form">
                 <h2 class="titulo">Sobre Você</h2>
-            <form onsubmit="Post(this); return false;">
-                <input type="text" name="nome" placeholder="NOME*" class="fordform" required>
-                <input type="email" name="email" placeholder="E-MAIL*" class="fordform" required>
-                  <input type="text" name="cpf" placeholder="CPF*" class="fordform" required>
+                <form onsubmit="Post(this); return false;">
+                    <input type="text" name="nome" placeholder="NOME*" class="fordform" required>
+                    <input type="email" name="email" placeholder="E-MAIL*" class="fordform" required>
+                    <input type="text" name="cpf" placeholder="CPF*" class="fordform" required>
                     <input type="text" name="sobrenome" placeholder="SOBRENOME*" class="fordform" required>
-                <input type="tel" name="telefone" placeholder="TELEFONE*" class="fordform" required>
-               
-                <select name="tipo_contato" id="tipo_contato" class="fordform" aria-label="Motivo do Contato" required>
-                <option value="" disabled selected>TIPO DE CONTATO*</option>
-                <option value="elogio">Elogio</option>
-                <option value="reclamacao">Reclamação</option>
-               <option value="solicitacao">Solicitação</option>
-            </select>
-                <textarea name="mensagem" placeholder="MENSAGEM*" class="fordform" required></textarea>
-            <button type="submit" id="enviarBtn">Enviar</button>
-            </form>
+                    <input type="tel" name="telefone" placeholder="TELEFONE*" class="fordform" required>
+                   
+                    <select name="tipo_contato" id="tipo_contato" class="fordform" aria-label="Motivo do Contato" required>
+                        <option value="" disabled selected>COMO DESEJA SER CONTATADO*</option>
+                        <option value="elogio">Elogio</option>
+                        <option value="reclamacao">Reclamação</option>
+                        <option value="solicitacao">Solicitação</option>
+                    </select>
+
+                    <textarea name="mensagem" placeholder="MENSAGEM*" class="fordform" required></textarea>
+                     
+                    <div class="lgpd-container">
+                        <p class="lgpd-texto">
+                            Os dados serão mantidos em nossa base de dados, só enquanto for desejado por você. 
+                            A qualquer momento, será possível editar ou remover tais dados de acordo com os 
+                            <a href="https://www.ford.com.br/politica-de-privacidade/" target="_blank">Termos e Condições</a>.
+                        </p>
+                        
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="termo_lgpd" name="termo_lgpd">
+                            <label for="termo_lgpd">Sim. Li e concordo.</label>
+                        </div>
+
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="marketing_lgpd" name="marketing_lgpd">
+                            <label for="marketing_lgpd">Sim. Também quero receber descontos e novidades.</label>
+                            
+                        </div>
+                    </div>
+
+                    <button type="submit" id="enviarBtn" disabled>Enviar</button>
+                    </form>
             </div>
         </div>
     </main>
+
     <footer>
         <nav id="social">
             <ul>
@@ -66,8 +83,9 @@
             </ul>
         </nav>
         <div>
-           <img src="img/ford-96.png" width="70"  alt="Logotipo da Ford">
+           <img src="img/ford-96.png" width="70" alt="Logotipo da Ford">
         </div>
-    </footer>    
-</body>
+    </footer> 
+    <script src="js/form.js"></script>   
+  </body>
 </html>

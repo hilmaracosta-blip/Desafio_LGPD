@@ -3,7 +3,7 @@ function Post(form) {
     const dados = Object.fromEntries(formData.entries());
     
     console.log("Dados do Formulário:", dados);
-    alert("Mensagem enviada com sucesso, " + dados.nome + "!");
+    alert("Mensagem enviada com sucesso, " + dados.nome + "! Seus dados estão protegidos conforme a LGPD.");
     form.reset();
 }
 
@@ -22,3 +22,17 @@ window.onload = function() {
         };
     }
 };
+
+const checkbox = document.getElementById("termo_lgpd");
+const botao = document.getElementById("enviarBtn");
+
+checkbox.addEventListener("change", function () {
+
+    if (checkbox.checked) {
+        botao.disabled = false;
+    } else {
+        botao.disabled = true;
+    }
+
+});
+
